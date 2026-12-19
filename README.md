@@ -1,3 +1,5 @@
+![Malik Ahsan Riaz — AI Security & Red Teaming](banner.png)
+
 # Malik Ahsan Riaz
 
 **Certified Ethical Hacker (CEH — EC-Council) · AI Security & Red Teaming Researcher**
