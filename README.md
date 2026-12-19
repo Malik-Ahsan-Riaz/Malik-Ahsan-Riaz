@@ -19,7 +19,7 @@ not just attacks.
 | 🪱 [**PromptWorm**](https://github.com/Malik-Ahsan-Riaz/promptworm) | Self-propagating prompt injection across AI agents + sanitizer defense | 83% infected → 8% with defense |
 | 👻 [**GhostSense**](https://github.com/Malik-Ahsan-Riaz/ghostsense) | Through-wall WiFi presence sensing + privacy defense | 100% detection → 48% with defense |
 | 🛡️ [**CamGuard**](https://github.com/Malik-Ahsan-Riaz/camguard) | Camphishing page detector with 0–100 risk score | Fake lure link: 100/100 BLOCK |
-| 🤖 [**RiazAI**](https://github.com/Malik-Ahsan-Riaz/riazai) | Private ChatGPT-style chat running 100% locally via Ollama | Offline, no account |
+| 🤖 [**AR GPT**](https://github.com/Malik-Ahsan-Riaz/argpt) | Private ChatGPT-style chat running 100% locally via Ollama | Offline, no account |
 
 Every repo includes installation instructions for Windows and Kali Linux.
 
