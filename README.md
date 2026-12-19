@@ -1,18 +1,43 @@
-# 💫 About Me:
-🔭 I'm currently working on Cybersecurity Projects and Practical Security Labs.<br><br>👯 I'm looking to collaborate on Cybersecurity, Ethical Hacking, and Network Security Projects.<br><br>🤝 I'm looking for help with Advanced Penetration Testing and Practical Cybersecurity Skills.<br><br>🌱 I'm currently learning Ethical Hacking, Vulnerability Assessment, Network Security, and Linux.<br><br>💬 Ask me about Ethical Hacking, Nmap, Wireshark, Kali Linux, and Cisco Networking.<br><br>⚡ Fun fact: I'm a Certified Ethical Hacker (CEH) with Cisco certifications and a passion for exploring cybersecurity.
+# Malik Ahsan Riaz
 
+**Certified Ethical Hacker (CEH — EC-Council) · AI Security & Red Teaming Researcher**
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?id=100069234878527) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ahsanmalik.pti) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/muhammad-ahsan-riaz-8385a43b2?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@ahsanmalik.pti) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ahsanmalik_pti) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahsanmalik.pti@gmail.com) 
+BS Cyber Security student at The Islamia University of Bahawalpur, based in
+Kot Addu, Pakistan. I build security tools nobody else is building — and I
+believe in lab-only research, written permission, and building defenses,
+not just attacks.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Malik-Ahsan-Riaz&theme=shadow_red&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Malik-Ahsan-Riaz&theme=shadow_red&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Malik-Ahsan-Riaz&theme=shadow_red&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+🌐 **Portfolio:** [malik-ahsan-riaz.github.io](https://malik-ahsan-riaz.github.io) ·
+💼 **LinkedIn:** [Muhammad Ahsan Riaz](https://www.linkedin.com/in/muhammad-ahsan-riaz-8385a43b2) ·
+📧 developwithahsan@gmail.com
 
----
-[![](https://komarev.com/ghpvc/?username=Malik-Ahsan-Riaz&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🚀 Featured Projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What it does | Result |
+|---|---|---|
+| 🧬 [**EvoRed**](https://github.com/Malik-Ahsan-Riaz/evored) | Self-evolving multilingual AI red team (genetic algorithm, 4 languages, real-LLM mode via Ollama) | Attack success 21% → 83% |
+| 🪱 [**PromptWorm**](https://github.com/Malik-Ahsan-Riaz/promptworm) | Self-propagating prompt injection across AI agents + sanitizer defense | 83% infected → 8% with defense |
+| 👻 [**GhostSense**](https://github.com/Malik-Ahsan-Riaz/ghostsense) | Through-wall WiFi presence sensing + privacy defense | 100% detection → 48% with defense |
+| 🛡️ [**CamGuard**](https://github.com/Malik-Ahsan-Riaz/camguard) | Camphishing page detector with 0–100 risk score | Fake lure link: 100/100 BLOCK |
+| 🤖 [**MalikGPT**](https://github.com/Malik-Ahsan-Riaz/malikgpt) | Private ChatGPT-style chat running 100% locally via Ollama | Offline, no account |
+
+Every repo includes installation instructions for Windows and Kali Linux.
+
+## 🏆 Certifications
+
+- Certified Ethical Hacker (CEH) — EC-Council
+- Cisco Ethical Hacker · CCNA: Introduction to Networks
+- Cisco Network Technician Career Path · Introduction to Cyber Security
+
+## 🛠️ Skills
+
+AI/LLM Security · Red Teaming · Prompt Injection Research · Python ·
+Kali Linux · Nmap · Wireshark · Burp Suite · SQLMap · Hashcat ·
+Aircrack-ng · OSINT · WiFi/CSI Sensing · Phishing Detection ·
+Genetic Algorithms · Local LLMs (Ollama) · Git & GitHub
+
+## 🎯 Currently
+
+Seeking an internship or entry-level role in Cyber Security.
+Researching multilingual LLM guardrails — because most AI defenses are built
+for English, but attackers speak every language.
