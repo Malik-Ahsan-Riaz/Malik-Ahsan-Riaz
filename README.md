@@ -13,6 +13,6 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=MalikAhsanRiaz&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=MalikAhsanRiaz&icon=0&color=0)](https://visitcount.itsvg.in)
+[![Profile views](https://komarev.com/ghpvc/?username=MalikAhsanRiaz&color=dc143c&style=flat)](https://github.com/MalikAhsanRiaz)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
