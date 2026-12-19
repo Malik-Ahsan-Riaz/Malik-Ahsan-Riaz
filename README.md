@@ -41,3 +41,7 @@ Genetic Algorithms · Local LLMs (Ollama) · Git & GitHub
 Seeking an internship or entry-level role in Cyber Security.
 Researching multilingual LLM guardrails — because most AI defenses are built
 for English, but attackers speak every language.
+
+## 🐍 Contribution Snake
+
+![Snake animation](https://raw.githubusercontent.com/Malik-Ahsan-Riaz/Malik-Ahsan-Riaz/output/github-snake-dark.svg)
